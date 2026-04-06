@@ -8,7 +8,7 @@ const getEnvVar = (key, defaultValue) => {
   return process.env[key] || defaultValue
 }
 
-const supabaseUrl = getEnvVar('VITE_SUPABASE_URL', 'http://127.0.0.1:54321')
-const supabaseAnonKey = getEnvVar('VITE_SUPABASE_ANON_KEY', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZS1kZW1vIiwicm9sZSI6ImFub24iLCJleHAiOjE5ODM4MTI5OTZ9.CRXP1A7WOeoJeXxjNni43kdQwgnWNReilDMblYTn_I0')
+const supabaseUrl = getEnvVar('VITE_SUPABASE_URL', 'https://tjgmhirbdyacbeodippv.supabase.co')
+const supabaseAnonKey = getEnvVar('VITE_SUPABASE_ANON_KEY', 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRqZ21oaXJiZHlhY2Jlb2RpcHB2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU0ODgyNDcsImV4cCI6MjA5MTA2NDI0N30.uZltD2c9ThpPHNk6noiZi_JJBlou6mr9_wD16o6cOqU')
 
 export const supabase = createClient(supabaseUrl, supabaseAnonKey)
