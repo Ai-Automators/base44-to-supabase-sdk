@@ -11,7 +11,8 @@
     "test:run": "vitest run",
     "lint": "echo 'No linting configured yet'",
     "build": "echo 'No build step required - ES modules'",
-    "prepublishOnly": "npm run test:run"
+    "prepublishOnly": "npm run test:run",
+    "dev": "python3 dashboard_server.py"
   },
   "keywords": [
     "base44",
